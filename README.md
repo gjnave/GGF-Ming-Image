@@ -1,5 +1,7 @@
 # Get Going Fast Ming Image Standalone
 
+[![An illustrated moon gate framing mountains beneath a red crescent](assets/ming-image.jpg)](https://getgoingfast.pro/tools/ming-image/)
+
 Windows-first local Ming-Image generation with a normal prompt box and no node graph.
 
 ## Install and run
