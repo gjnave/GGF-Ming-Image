@@ -6,7 +6,7 @@ Windows-first local Ming-Image generation with a normal prompt box and no node g
 
 ## Install and run
 
-Extract the four member ZIP files, run installer.bat once, then open run.bat. Open Settings, choose a Ming profile, and click Install / resume profile. Then open Generate.
+Extract all files from the member ZIP, run installer.bat once, then open run.bat. For an existing installation, extract the new ZIP into the same folder and run update.bat. Open Settings, choose a Ming profile, and click Install / resume profile. Then open Generate.
 
 For manual setup from this source, use Windows, Python 3.12, an NVIDIA CUDA driver, and Command Prompt in the repository folder:
 
