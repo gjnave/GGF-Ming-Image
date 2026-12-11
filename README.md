@@ -6,7 +6,9 @@ Windows-first local Ming-Image generation with a normal prompt box and no node g
 
 ## Install and run
 
-The GGF member package includes a double-click installer and launcher. For manual setup from this source, use Windows, Python 3.12, an NVIDIA CUDA driver, and Command Prompt in the repository folder:
+Extract the four member ZIP files, run installer.bat once, then open run.bat. Open Settings, choose a Ming profile, and click Install / resume profile. Then open Generate.
+
+For manual setup from this source, use Windows, Python 3.12, an NVIDIA CUDA driver, and Command Prompt in the repository folder:
 
 ```bat
 py -3.12 -m venv .venv
